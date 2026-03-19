@@ -1,0 +1,6 @@
+node_modules/
+dist/
+skills_index.json
+skills_summary.md
+summarize_skills.py
+webmcp/

@@ -1,0 +1,1 @@
+essas imagens devem ser usadas em contexto especifico, só podem ser usadas obrigatoriamente no inicio de cada seção ao lado do titulo, não devem ser usadas no hero, o tamanho delas deve ser medio, é explicitamente proibido adicionar algum tipo de movimentação nelas, elas devem ficar fixar proximas aos titulos, evitar repetições de imagens

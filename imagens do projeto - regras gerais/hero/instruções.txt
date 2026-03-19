@@ -1,0 +1,1 @@
+vc deve criar cards coloridos e inserir cada uma dessas imagens dentro desses cards, as imagens devem ter um efeito de transbordar o card, elas devem ficar perfeitamente alinhadas e em tamanho grande
